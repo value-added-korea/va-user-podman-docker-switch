@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Enable Docker Only
+Comment=Enable docker rootless and disable podman
+Exec=podman_docker_cli --docker-only
+Icon=docker
+Terminal=false
+Type=Application
+Categories=System;Utility;

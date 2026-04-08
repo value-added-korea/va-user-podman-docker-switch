@@ -1,0 +1,10 @@
+Package: podman-utils
+Version: 1.0.0
+Architecture: all
+Maintainer: User <user@example.com>
+Installed-Size: 11816
+Depends: bash, python3, python3-pyqt6
+Section: utils
+Priority: optional
+Description: Utilities to toggle between podman and docker rootless services
+ Includes a CLI and system tray app.

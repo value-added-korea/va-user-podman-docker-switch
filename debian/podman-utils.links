@@ -1,0 +1,2 @@
+usr/share/podman_utils/podman_docker_cli.py usr/bin/podman_docker_cli
+usr/share/podman_utils/podman_docker_tray.py usr/bin/podman_docker_tray

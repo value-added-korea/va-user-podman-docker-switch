@@ -1,0 +1,47 @@
+.TH PODMAN_DOCKER_CLI 1 "April 2026" "1.0.0" "System Utilities"
+.SH NAME
+podman_docker_cli \- Switch between Podman and Docker rootless user services.
+.SH SYNOPSIS
+.B podman_docker_cli
+[\fB\-\-podman\-only\fR]
+[\fB\-\-docker\-only\fR]
+[\fB\-\-both\-enabled\fR]
+[\fB\-\-both\-disabled\fR]
+[\fB\-\-status\fR]
+[\fB\-h\fR|\fB\-\-help\fR]
+
+.SH DESCRIPTION
+.B podman_docker_cli
+is a command-line script utilizing `systemctl --user` to handle the logic
+of enabling or disabling the Podman and Docker socket and service files in user space.
+It also serves as the CLI backend for the KDE System Tray widget.
+
+.SH OPTIONS
+.TP
+\fB\-\-podman\-only\fR
+Enable Podman strictly and disable Docker endpoints. Starts \fIpodman.socket\fR and \fIpodman.service\fR.
+.TP
+\fB\-\-docker\-only\fR
+Enable Docker strictly and disable Podman endpoints. Starts \fIdocker.socket\fR and \fIdocker.service\fR.
+.TP
+\fB\-\-both\-enabled\fR
+Enable both Podman and Docker rootsless services simultaneously.
+.TP
+\fB\-\-both\-disabled\fR
+Disable both Podman and Docker rootless services simultaneously.
+.TP
+\fB\-\-status\fR
+Print the current active status in formatted JSON.
+.TP
+\fB\-h\fR, \fB\-\-help\fR
+Show verbose help message and exit.
+
+.SH EXAMPLES
+.B podman_docker_cli --podman-only
+Starts your podman endpoints, stops docker.
+.PP
+.B podman_docker_cli --status
+Returns {"podman": true, "docker": false}
+
+.SH AUTHOR
+System Utilities

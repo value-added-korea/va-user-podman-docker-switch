@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Disable Podman & Docker
+Comment=Disable both podman and docker rootless
+Exec=podman_docker_cli --both-disabled
+Icon=application-x-zerosize
+Terminal=false
+Type=Application
+Categories=System;Utility;

@@ -1,0 +1,12 @@
+Source: podman-utils
+Section: utils
+Priority: optional
+Maintainer: User <user@example.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.5.0
+
+Package: podman-utils
+Architecture: all
+Depends: ${misc:Depends}, bash, python3, python3-pyqt6
+Description: Utilities to toggle between podman and docker rootless services
+ Includes a CLI and system tray app.

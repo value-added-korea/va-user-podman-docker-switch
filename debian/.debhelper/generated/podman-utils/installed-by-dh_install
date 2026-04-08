@@ -1,0 +1,13 @@
+./src/podman_docker_cli.py
+./src/podman_docker_tray.py
+./src/desktop/both-disabled.desktop
+./src/desktop/both-enabled.desktop
+./src/desktop/docker-only.desktop
+./src/desktop/podman-docker-tray-autostart.desktop
+./src/desktop/podman-only.desktop
+./src/icons/both_active.ico
+./src/icons/docker-active.ico
+./src/icons/none-active.svg
+./src/icons/podman-active.svg
+./src/icons/wrk_graphics
+./src/desktop/podman-docker-tray-autostart.desktop

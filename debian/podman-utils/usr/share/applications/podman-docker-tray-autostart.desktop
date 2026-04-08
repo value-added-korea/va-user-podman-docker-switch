@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Podman & Docker Tray
+Comment=System tray widget for toggling rootless Podman and Docker
+Exec=podman_docker_tray
+Icon=network-server
+Terminal=false
+Type=Application
+Categories=System;Utility;
+X-GNOME-Autostart-enabled=true
+X-KDE-autostart-after=panel
