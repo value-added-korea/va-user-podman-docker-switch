@@ -1,8 +1,8 @@
 [Desktop Entry]
-Name=KDE Tray Enable Docker Only
+Name=VA Tray Enable Docker Only
 Comment=Enable docker rootless and disable podman
 Exec=podman_docker_cli --docker-only
-Icon=/usr/share/podman_utils/icons/docker-active.ico
+Icon=/usr/share/va/podman_utils/icons/docker-active.ico
 Terminal=false
 Type=Application
 Categories=System;Utility;

@@ -16,7 +16,7 @@ class PodmanDockerTray:
         # Determine paths to icons
         script_dir = os.path.dirname(os.path.realpath(__file__))
         local_icon_dir = os.path.join(script_dir, "icons")
-        system_icon_dir = "/usr/share/podman_utils/icons"
+        system_icon_dir = "/usr/share/va/podman_utils/icons"
         
         icon_dir = local_icon_dir if os.path.isdir(local_icon_dir) else system_icon_dir
         
@@ -132,7 +132,7 @@ class PodmanDockerTray:
     def show_about(self):
         QMessageBox.information(
             None,
-            "About Podman & Docker Tray",
+            "About VA Tray",
             "This utility lets you gracefully toggle your user-land Podman and Docker socket endpoints.\n\n"
             "- Toggle Podman: Switches your Podman socket ON/OFF\n"
             "- Toggle Docker: Switches your Docker socket ON/OFF\n"

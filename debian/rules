@@ -1,3 +1,8 @@
 #!/usr/bin/make -f
 %:
 	dh $@
+
+override_dh_install:
+	dh_install
+	mkdir -p debian/rootless-podman-docker-gui-switch/usr/share/va/podman_utils/icons/
+	find src/icons/ -maxdepth 1 -type f \( -name "*.svg" -o -name "*.png" -o -name "*.ico" \) -exec cp -p {} debian/rootless-podman-docker-gui-switch/usr/share/va/podman_utils/icons/ \; || true

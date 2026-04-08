@@ -1,9 +1,26 @@
-__pycache__/
-*.py[cod]
-*$py.class
-*.deb
-*.rpm
+# Build artifacts
+dist/
 build_rpm/
-.venv/
-wrk_graphics/
-extracted_deb_package/
+build_cli_deb/usr/
+build_cli_deb/tmp/
+
+# Debian package build bounds
+debian/.debhelper/
+debian/files
+debian/debhelper-build-stamp
+debian/*.substvars
+debian/*.log
+debian/rootless-podman-docker-gui-switch/
+debian/rootless-podman-docker-cli-switch/
+debian/rootless-podman-docker-kde-switch*/
+
+# Arch package build bounds
+arch/pkg/
+arch/src/
+arch/*.zst
+arch/*.gz
+arch/*.tar.xz
+
+# Python caches
+__pycache__/
+*.pyc

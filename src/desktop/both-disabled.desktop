@@ -1,8 +1,8 @@
 [Desktop Entry]
-Name=KDE Tray Disable Podman & Docker
+Name=VA Tray Disable Podman & Docker
 Comment=Disable both podman and docker rootless
 Exec=podman_docker_cli --both-disabled
-Icon=/usr/share/podman_utils/icons/none-active.svg
+Icon=/usr/share/va/podman_utils/icons/none-active.svg
 Terminal=false
 Type=Application
 Categories=System;Utility;

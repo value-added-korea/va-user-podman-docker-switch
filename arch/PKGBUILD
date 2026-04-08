@@ -1,0 +1,44 @@
+pkgbase=va-podman-utils
+pkgname=('rootless-podman-docker-gui-switch' 'rootless-podman-docker-cli-switch')
+pkgver=1.0.1
+pkgrel=1
+pkgdesc="VA User Podman Docker Switch system tray utility"
+arch=('any')
+url="https://example.com"
+license=('MIT')
+source=()
+sha256sums=()
+
+package_rootless-podman-docker-gui-switch() {
+    pkgdesc="VA User Podman Docker Switch system tray utility"
+    depends=('bash' 'python' 'python-pyqt6' 'rootless-podman-docker-cli-switch')
+
+    install -d "${pkgdir}/usr/share/va/podman_utils/icons"
+    install -Dm755 "${startdir}/../src/podman_docker_tray.py" "${pkgdir}/usr/share/va/podman_utils/podman_docker_tray.py"
+    install -Dm755 "${startdir}/../src/podman_docker_cli.py" "${pkgdir}/usr/share/va/podman_utils/podman_docker_cli.py"
+    
+    cp -p "${startdir}/../src/icons/"*.{svg,png,ico} "${pkgdir}/usr/share/va/podman_utils/icons/" 2>/dev/null || true
+
+    install -d "${pkgdir}/usr/share/applications"
+    install -m644 "${startdir}/../src/desktop/"* "${pkgdir}/usr/share/applications/"
+    
+    install -d "${pkgdir}/etc/xdg/autostart"
+    install -m644 "${startdir}/../src/desktop/podman-docker-tray-autostart.desktop" "${pkgdir}/etc/xdg/autostart/"
+
+    install -d "${pkgdir}/usr/bin"
+    ln -s ../share/va/podman_utils/podman_docker_tray.py "${pkgdir}/usr/bin/podman_docker_tray"
+}
+
+package_rootless-podman-docker-cli-switch() {
+    pkgdesc="VA User Podman Docker Switch (CLI Only)"
+    depends=('bash' 'python')
+
+    install -d "${pkgdir}/usr/share/va/podman_utils"
+    install -Dm755 "${startdir}/../src/podman_docker_cli.py" "${pkgdir}/usr/share/va/podman_utils/podman_docker_cli.py"
+    
+    install -d "${pkgdir}/usr/share/man/man1"
+    install -m644 "${startdir}/../src/podman_docker_cli.1" "${pkgdir}/usr/share/man/man1/"
+
+    install -d "${pkgdir}/usr/bin"
+    ln -s ../share/va/podman_utils/podman_docker_cli.py "${pkgdir}/usr/bin/podman_docker_cli"
+}

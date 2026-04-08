@@ -1,0 +1,4 @@
+src/podman_docker_cli.py usr/share/va/podman_utils/
+src/podman_docker_tray.py usr/share/va/podman_utils/
+src/desktop/* usr/share/applications/
+src/desktop/podman-docker-tray-autostart.desktop etc/xdg/autostart/

@@ -1,6 +1,0 @@
-src/*.py usr/share/podman_utils/
-src/desktop/* usr/share/applications/
-src/icons/*.svg usr/share/podman_utils/icons/
-src/icons/*.ico usr/share/podman_utils/icons/
-src/icons/*.png usr/share/podman_utils/icons/
-src/desktop/podman-docker-tray-autostart.desktop etc/xdg/autostart/
