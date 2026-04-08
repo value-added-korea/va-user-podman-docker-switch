@@ -2,7 +2,7 @@ Package: podman-utils
 Version: 1.0.0
 Architecture: all
 Maintainer: User <user@example.com>
-Installed-Size: 11816
+Installed-Size: 11817
 Depends: bash, python3, python3-pyqt6
 Section: utils
 Priority: optional

@@ -19,4 +19,4 @@ e4022d4e6facad1f84494e5a58955a80  usr/share/podman_utils/icons/wrk_graphics/bak_
 70ef6230b51f5d9d35b26a59795d9931  usr/share/podman_utils/icons/wrk_graphics/pod_docker_active_png
 f04725694559fe8623400b2ec46d276b  usr/share/podman_utils/icons/wrk_graphics/pod_docker_active_png.svg
 db08a04b01923d200435bbdbec76c476  usr/share/podman_utils/podman_docker_cli.py
-249467e768162d6f8a0c2c73e9b84b89  usr/share/podman_utils/podman_docker_tray.py
+4c912f4851aa9bfbaedc81444792c797  usr/share/podman_utils/podman_docker_tray.py

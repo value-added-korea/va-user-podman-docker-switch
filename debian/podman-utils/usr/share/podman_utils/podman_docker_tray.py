@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import sys
 import os
-from PyQt6.QtWidgets import QApplication, QSystemTrayIcon, QMenu
+from PyQt6.QtWidgets import QApplication, QSystemTrayIcon, QMenu, QMessageBox
 from PyQt6.QtGui import QIcon, QAction
 from PyQt6.QtCore import QTimer
 
@@ -39,9 +39,23 @@ class PodmanDockerTray:
         
         self.menu.addSeparator()
         
+        self.all_on_action = QAction("All On")
+        self.all_on_action.triggered.connect(self.all_on)
+        self.menu.addAction(self.all_on_action)
+        
+        self.all_off_action = QAction("All Off")
+        self.all_off_action.triggered.connect(self.all_off)
+        self.menu.addAction(self.all_off_action)
+
+        self.menu.addSeparator()
+        
         self.quit_action = QAction("Quit")
         self.quit_action.triggered.connect(self.app.quit)
         self.menu.addAction(self.quit_action)
+
+        self.about_action = QAction("About")
+        self.about_action.triggered.connect(self.show_about)
+        self.menu.addAction(self.about_action)
         
         self.tray_icon.setContextMenu(self.menu)
         
@@ -106,6 +120,26 @@ class PodmanDockerTray:
         else:
             cli.enable_docker()
         self.update_state()
+
+    def all_on(self):
+        cli.action_both_enabled()
+        self.update_state()
+
+    def all_off(self):
+        cli.action_both_disabled()
+        self.update_state()
+
+    def show_about(self):
+        QMessageBox.information(
+            None,
+            "About Podman & Docker Tray",
+            "This utility lets you gracefully toggle your user-land Podman and Docker socket endpoints.\n\n"
+            "- Toggle Podman: Switches your Podman socket ON/OFF\n"
+            "- Toggle Docker: Switches your Docker socket ON/OFF\n"
+            "- All On: Turns both socket instances ON simultaneously\n"
+            "- All Off: Turns both socket instances OFF simultaneously\n\n"
+            "This ensures you do not waste system resources or face port conflicts."
+        )
 
 def main():
     app = QApplication(sys.argv)

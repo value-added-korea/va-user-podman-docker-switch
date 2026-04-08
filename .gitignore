@@ -5,4 +5,5 @@ __pycache__/
 *.rpm
 build_rpm/
 .venv/
-src/icons/wrk_graphics
+wrk_graphics/
+extracted_deb_package/

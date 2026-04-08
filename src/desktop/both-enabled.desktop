@@ -1,8 +1,8 @@
 [Desktop Entry]
-Name=Enable Podman & Docker
+Name=KDE Tray Enable Podman & Docker
 Comment=Enable both podman and docker rootless
 Exec=podman_docker_cli --both-enabled
-Icon=network-server
+Icon=/usr/share/podman_utils/icons/both_active.ico
 Terminal=false
 Type=Application
 Categories=System;Utility;

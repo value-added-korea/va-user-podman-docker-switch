@@ -24,7 +24,7 @@ mkdir -p %{buildroot}/usr/share/man/man1
 cp -p src/*.py %{buildroot}/usr/share/podman_utils/
 cp -p src/desktop/* %{buildroot}/usr/share/applications/
 cp -p src/desktop/podman-docker-tray-autostart.desktop %{buildroot}/etc/xdg/autostart/
-cp -p src/icons/* %{buildroot}/usr/share/podman_utils/icons/
+cp -p src/icons/*.svg src/icons/*.png src/icons/*.ico %{buildroot}/usr/share/podman_utils/icons/
 cp -p src/*.1 %{buildroot}/usr/share/man/man1/
 
 # Map extensionaless global commands
