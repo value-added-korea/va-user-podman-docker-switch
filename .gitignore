@@ -13,7 +13,7 @@ debian/*.log
 debian/rootless-podman-docker-gui-switch/
 debian/rootless-podman-docker-cli-switch/
 debian/rootless-podman-docker-kde-switch*/
-
+*.deb
 # Arch package build bounds
 arch/pkg/
 arch/src/
